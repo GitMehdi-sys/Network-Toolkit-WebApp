@@ -66,8 +66,8 @@ A professional, full-stack web application for network diagnostics and analysis.
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/elmehdi/network-toolkit.git
-cd network-toolkit
+git clone https://github.com/elmehdi/network-toolkit-WebApp.git
+cd network-toolkit-WebApp
 ```
 
 2. **Create a virtual environment** (recommended)
@@ -337,4 +337,5 @@ If you have any questions or run into issues, please open an issue on GitHub.
 
 ## **Procfile** (New File for Railway/Heroku)
 ```
+
 web: gunicorn app:app
